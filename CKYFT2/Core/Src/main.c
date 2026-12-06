@@ -116,13 +116,13 @@ int main(void)
   {
     len = rxLen;
     memcpy(jiao, (const void*)rxBuf, len);
-    rxDone = 0;
-		if (len == 2 && jiao[0] == 0xA5)
+    rxDone =0;
+		if (len == 2&&jiao[0]==0xA5)
       CDC_SendByte(CRC08_Calculate(jiao, 2));
-    else if (len == 3 && jiao[0] == 0xA5 && CRC08_Verify(jiao, 3))
+    else if (len==3&&jiao[0]==0xA5&&CRC08_Verify(jiao, 3))
     {
-      uint8_t deg = jiao[1];
-        __HAL_TIM_SET_COMPARE(&htim4, TIM_CHANNEL_3,50 + (uint32_t)deg * 200 / 180);
+      uint8_t deg=jiao[1];
+        __HAL_TIM_SET_COMPARE(&htim4, TIM_CHANNEL_3,50 + (uint8_t)deg * 200/180);
         CDC_SendByte(deg); 
 		}
 	}
