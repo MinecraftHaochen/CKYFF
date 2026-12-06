@@ -1,3 +1,1 @@
-# CKYF
-CKYFS1s2s3分别第一二三项任务，s2中TIM1psc=71arr=99TIM2psc=7199arr=1999
-角度=180°*（CCR-CCR最小）/CCR最大最小差值
+T1为串口发送A5角度，返回CRC8，发送A5角度CRC8使舵机转动且返回角度，T2为usb虚拟串口，T3为返回最长子串
