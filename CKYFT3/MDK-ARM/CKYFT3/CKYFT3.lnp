@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+"ckyft3\startup_stm32f103xb.o"
+"ckyft3\main.o"
+"ckyft3\stm32f1xx_it.o"
+"ckyft3\stm32f1xx_hal_msp.o"
+"ckyft3\stm32f1xx_hal_gpio_ex.o"
+"ckyft3\stm32f1xx_hal_uart.o"
+"ckyft3\stm32f1xx_hal.o"
+"ckyft3\stm32f1xx_hal_rcc.o"
+"ckyft3\stm32f1xx_hal_rcc_ex.o"
+"ckyft3\stm32f1xx_hal_gpio.o"
+"ckyft3\stm32f1xx_hal_dma.o"
+"ckyft3\stm32f1xx_hal_cortex.o"
+"ckyft3\stm32f1xx_hal_pwr.o"
+"ckyft3\stm32f1xx_hal_flash.o"
+"ckyft3\stm32f1xx_hal_flash_ex.o"
+"ckyft3\stm32f1xx_hal_exti.o"
+"ckyft3\system_stm32f1xx.o"
+--strict --scatter "CKYFT3\CKYFT3.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "CKYFT3.map" -o CKYFT3\CKYFT3.axf
