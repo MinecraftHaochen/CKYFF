@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"ckyfiv2\startup_stm32f103xb.o"
+"ckyfiv2\main.o"
+"ckyfiv2\gpio.o"
+"ckyfiv2\spi.o"
+"ckyfiv2\usart.o"
+"ckyfiv2\stm32f1xx_it.o"
+"ckyfiv2\stm32f1xx_hal_msp.o"
+"ckyfiv2\stm32f1xx_hal_gpio_ex.o"
+"ckyfiv2\stm32f1xx_hal_spi.o"
+"ckyfiv2\stm32f1xx_hal.o"
+"ckyfiv2\stm32f1xx_hal_rcc.o"
+"ckyfiv2\stm32f1xx_hal_rcc_ex.o"
+"ckyfiv2\stm32f1xx_hal_gpio.o"
+"ckyfiv2\stm32f1xx_hal_dma.o"
+"ckyfiv2\stm32f1xx_hal_cortex.o"
+"ckyfiv2\stm32f1xx_hal_pwr.o"
+"ckyfiv2\stm32f1xx_hal_flash.o"
+"ckyfiv2\stm32f1xx_hal_flash_ex.o"
+"ckyfiv2\stm32f1xx_hal_exti.o"
+"ckyfiv2\stm32f1xx_hal_uart.o"
+"ckyfiv2\system_stm32f1xx.o"
+--strict --scatter "CKYFIV2\CKYFIV2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "CKYFIV2.map" -o CKYFIV2\CKYFIV2.axf
